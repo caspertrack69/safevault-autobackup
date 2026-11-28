@@ -8,7 +8,10 @@ $csrf = safevault_csrf_token();
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#2563eb">
     <title>SafeVault AutoBackup</title>
+    <link rel="icon" type="image/png" href="assets/brand/safevault-logo.png">
+    <link rel="apple-touch-icon" href="assets/brand/safevault-logo.png">
     <link rel="stylesheet" href="assets/app.css">
 </head>
 <body data-csrf="<?= htmlspecialchars($csrf, ENT_QUOTES, 'UTF-8') ?>">
@@ -16,7 +19,14 @@ $csrf = safevault_csrf_token();
 <header class="topbar">
     <div class="topbar-inner">
         <div class="brand">
-            <div class="brand-icon">SV</div>
+            <img
+                class="brand-icon"
+                src="assets/brand/safevault-logo.png"
+                width="44"
+                height="44"
+                alt=""
+                aria-hidden="true"
+            >
             <div>
                 <div>SafeVault AutoBackup</div>
                 <div class="brand-sub">Backup &amp; Pulihkan Website Otomatis ke Cloud</div>
