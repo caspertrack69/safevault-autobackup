@@ -1,0 +1,12 @@
+# Tempelkan blok ini di dalam blok server {} Nginx pada VPS Anda
+# Mengamankan folder internal SafeVault AutoBackup dari akses publik
+
+location ~* ^/safevault/(storage|core)/ {
+    deny all;
+    return 403;
+}
+
+location ~* ^/safevault/.*\.(json|key|jsonl|sql|svenc|sh)$ {
+    deny all;
+    return 403;
+}
